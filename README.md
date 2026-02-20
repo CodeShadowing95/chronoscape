@@ -1,73 +1,110 @@
-# React + TypeScript + Vite
+# ChronoScape - Time Travel Agency ⏰🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, immersive Single Page Application showcasing a fictional time travel agency built with React, TypeScript, and Tailwind CSS.
 
-Currently, two official plugins are available:
+## 🎯 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### Interactive Sections
+- **Hero Section**: Eye-catching hero with animated gradients and era preview cards
+- **Interactive Timeline**: Clickable timeline showing three historical periods with dynamic content
+- **Destinations**: Detailed cards for each era (Cretaceous, Florence 1504, Paris 1889)
+- **AI-Powered Experience**: Multiple AI simulation features including:
+  - Destination recommender with personality quiz
+  - Virtual time guide chatbot
+  - AI-generated itinerary builder
+- **Time Traveler Card**: Generate personalized traveler identification cards
+- **About Section**: Agency mission, team profiles, and FAQ accordion
+- **Responsive Footer**: Complete with navigation links and social icons
 
-## React Compiler
+### Technical Highlights
+- ⚛️ Built with React 18 + TypeScript
+- 🎨 Styled with Tailwind CSS v3
+- 🔥 Vite for fast development and optimized builds
+- 📱 Fully responsive design
+- ✨ Smooth animations and transitions
+- 🎭 Era-specific color themes (Paris: gold/red, Cretaceous: green/ochre, Florence: burgundy/cream)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Getting Started
 
-## Expanding the ESLint configuration
+### Prerequisites
+- Node.js 16+ and npm
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Installation
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+```bash
+# Install dependencies
+npm install
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+# Start development server
+npm run dev
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+# Build for production
+npm run build
+
+# Preview production build
+npm run preview
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 🏗️ Project Structure
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
 ```
+src/
+├── components/
+│   ├── Header.tsx              # Sticky navigation header
+│   ├── Hero.tsx                # Landing hero section
+│   ├── Timeline.tsx            # Interactive timeline
+│   ├── Destinations.tsx        # Destinations wrapper
+│   ├── Paris1889Card.tsx       # Paris destination card
+│   ├── CretaceousCard.tsx      # Cretaceous destination card
+│   ├── Florence1504Card.tsx    # Florence destination card
+│   ├── AIExperience.tsx        # AI features wrapper
+│   ├── IARecommender.tsx       # AI destination quiz
+│   ├── TimeGuideChat.tsx       # Chat interface
+│   ├── ItineraryGenerator.tsx  # Itinerary builder
+│   ├── TimeTravelerCard.tsx    # ID card generator
+│   ├── AboutAgency.tsx         # About section
+│   └── Footer.tsx              # Site footer
+├── App.tsx                     # Main app component
+├── main.tsx                    # Entry point
+└── index.css                   # Global styles + Tailwind
+```
+
+## 🎨 Color Scheme
+
+- **Primary Gradient**: Purple (#7C3AED) → Blue (#3B82F6) → Teal (#14B8A6)
+- **Paris 1889**: Gold (#D4AF37) / Red (#8B0000)
+- **Cretaceous**: Green (#228B22) / Ochre (#CC7722)
+- **Florence 1504**: Burgundy (#8B0000) / Cream (#F5F5DC)
+
+## 🤖 AI Features (Mock Implementation)
+
+All AI features are front-end simulations using:
+- Hardcoded response sets for the chatbot
+- Simple logic for destination recommendations
+- Predefined itineraries for different traveler types
+- No external API calls (ready for future integration)
+
+## 📦 Technologies Used
+
+- React 18
+- TypeScript
+- Vite
+- Tailwind CSS v3
+- PostCSS
+- Autoprefixer
+
+## 🌐 Browser Support
+
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
+
+## 📝 License
+
+This is a demonstration project created for educational purposes.
+
+---
+
+**No timelines were harmed during the creation of this project** ✨
+
